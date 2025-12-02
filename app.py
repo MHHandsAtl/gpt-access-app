@@ -5,7 +5,7 @@ app = Flask(__name__)
 app.secret_key = 'HiHelloYou'  # Replace with a strong secret key
 
 # Replace with your hashed password (see Step 4 below)
-PASSWORD_HASH = 'scrypt:32768:8:1$TV08KdRAe1uXxyne$6c7af32ee0262c4ae4580e05d9b7ecdb889231f9b8e89be527e0449c41fd214c3ca1f5e973a7344cb2f6a5a9eda44c3a4155627948ce876ea6dc619c7a746111'
+PASSWORD_HASH = 'scrypt:32768:8:1$SYTGsF4XT393peSv$236678404d04277bf65b25437783288743ae5c560fbe809b8da9478b67fea4b80143088a0c7b16cd2d3d9aaeeffbbb9081a137c2a9ad1fbfd90b568ee86c8766'
 
 @app.route('/login', methods=['GET', 'POST'])
 def login():
